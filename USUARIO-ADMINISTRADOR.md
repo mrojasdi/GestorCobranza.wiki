@@ -1,6 +1,6 @@
 Welcome to the GestorCobranza wiki!
 
-# **USUARIO ADMINISTRADO**
+# **USUARIO ADMINISTRADOR**
 
 **# Gestión de Usuarios**
 
