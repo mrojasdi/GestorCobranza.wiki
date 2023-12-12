@@ -1,6 +1,6 @@
 Welcome to the GestorCobranza wiki!
 
-**### USUARIO FINAL**
+# **USUARIO FINAL**
 Registro e Inicio de Sesión
 Crear una Cuenta
 Para comenzar a utilizar la aplicación, sigue estos pasos:
