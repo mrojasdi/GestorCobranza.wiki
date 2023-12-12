@@ -1,5 +1,7 @@
 Welcome to the GestorCobranza wiki!
 
+# **USUARIO ADMINISTRADO**
+
 **# Gestión de Usuarios**
 
 Crear Nuevas Cuentas de Usuario
